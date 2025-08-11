@@ -1,0 +1,15 @@
+export { default as Navbar } from "./navbar/Navbar";
+export { default as Section } from "./section/Section";
+export { default as Dowlond } from "./dowloand/Dowlond";
+export { default as Premium } from "./premium/Premium";
+export { default as Support } from "./support/Support";
+export { default as Player} from "./player/Player";
+export { default as Search } from "./search/Search";
+export { default as Accardion } from "./accardion/Accardion";
+export { default as Searchbar } from "./searchbar/Searchbar";
+export { default as Hero } from "./hero/Hero";
+export { default as Avatars } from "./avatars/Avatars";
+export { default as Trending } from "./trending/Trending";
+export { default as Playlists } from "./playlists/Playlists";
+export { default as Footer } from "./footer/Footer";
+export { default as SearchBarTwo } from "./serchbartwo/SearchBarTwo";

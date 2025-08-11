@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #101010 ;
+  color: #fff;
+}
+a{
+  color:white;
+  transition: text-decoration 0.3s;
+}
+a:hover{
+  text-decoration: white;
+}
+@media screen and (max-width: 600px){
+	.searchbar{
+    width: 220px;
+  }
+}
